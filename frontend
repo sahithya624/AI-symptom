@@ -1,0 +1,6 @@
+i want to build a genai project on content creation 
+the user gives a topic it should generate content for different platform as Instagram twitter etc
+for frontend use stream lit and backend python 
+use model llama 3.3 versatile 70B from groq 
+the frontend should very interactive for the user as per the theme of the project 
+i want only app.py requiremnets.txt and .env 
